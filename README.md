@@ -1,1 +1,0 @@
-# metean-ler-yaz-l-m-
